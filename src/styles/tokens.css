@@ -1,0 +1,39 @@
+:root {
+  /* Studio & Surface Palette */
+  --color-studio: #eae1d5;
+  --color-studio-light: #f4eee6;
+  --color-card: rgba(252, 247, 241, 0.94);
+  --color-card-solid: #fcf7f1;
+  --color-footer-sage: #c4cec2;
+
+  /* Ink & Text */
+  --color-ink: #2b2420;
+  --color-ink-muted: #5c4f47;
+  --color-ink-subtle: #786a60;
+
+  /* Accents */
+  --color-blush: #e2beb1;
+  --color-gold: #b6935e;
+  --color-gold-deep: #8d6c3d;
+  --color-border: rgba(43, 36, 32, 0.12);
+  --color-border-strong: rgba(43, 36, 32, 0.24);
+
+  /* Typography (Max 2 font families: Great Vibes + Plus Jakarta Sans) */
+  --font-display: 'Great Vibes', cursive;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Layout */
+  --header-height: 72px;
+  --lane-max-width: 560px;
+
+  /* Radii */
+  --radius-sm: 0.625rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-footer: 2rem;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 20px 50px -15px rgba(43, 36, 32, 0.12);
+  --shadow-drawer: -12px 0 40px rgba(43, 36, 32, 0.14);
+}
