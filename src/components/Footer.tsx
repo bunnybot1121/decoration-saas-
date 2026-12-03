@@ -3,7 +3,7 @@ import { BUSINESS_INFO } from '../data/storyboard';
 
 export function Footer() {
   return (
-    <footer className="relative z-20 rounded-t-[var(--radius-footer)] bg-[var(--color-footer-sage)] px-5 py-14 text-[var(--color-ink)] sm:px-8 lg:px-12">
+    <footer className="relative z-20 rounded-t-[var(--radius-footer)] bg-[var(--color-footer-sage)] px-6 py-14 text-[var(--color-ink)] sm:px-10 lg:px-20 xl:px-24">
       <div className="mx-auto grid max-w-[1440px] gap-10 md:grid-cols-3">
         <div>
           <p className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--color-ink-muted)]">

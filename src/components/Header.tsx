@@ -22,7 +22,7 @@ export function Header({
 }: HeaderProps) {
   return (
     <header className="fixed top-0 right-0 left-0 z-40 h-[72px] border-b border-[var(--color-border)] bg-[var(--color-studio)]">
-      <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+      <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-6 sm:px-10 lg:px-20 xl:px-24">
         <a
           href="#top"
           onClick={(e) => {

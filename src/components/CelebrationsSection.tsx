@@ -22,7 +22,7 @@ export function CelebrationsSection({
   return (
     <section
       id="celebrations"
-      className="relative z-20 bg-[var(--color-studio-light)] px-5 py-20 sm:px-8 sm:py-28 lg:px-12"
+      className="relative z-20 bg-[var(--color-studio-light)] px-6 py-20 sm:px-10 sm:py-28 lg:px-20 xl:px-24"
     >
       <div className="mx-auto max-w-[1440px]">
         {/* Section Header + Quick Category Pills */}

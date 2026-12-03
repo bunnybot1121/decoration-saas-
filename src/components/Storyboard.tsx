@@ -31,7 +31,7 @@ export function Storyboard({
     SHOWCASE_TABS[0];
 
   return (
-    <div className="relative z-10 -mt-[calc(100vh-72px)] min-h-[380vh] px-5 sm:px-8 lg:px-12">
+    <div className="relative z-10 -mt-[calc(100vh-72px)] min-h-[380vh] px-6 sm:px-10 lg:px-20 xl:px-24">
       <div className="mx-auto max-w-[1440px]">
         {/* Beat 1: Hero (0% - 25%) */}
         <section
