@@ -110,10 +110,10 @@ export function Storyboard({
                 <span>Full-Service Decor</span>
               </div>
               <p className="mt-1.5 text-lg font-semibold text-[var(--color-ink)]">
-                5 Signature Event Types
+                Signature Event Styling
               </p>
               <p className="mt-1 text-sm text-[var(--color-ink-muted)]">
-                Birthdays, Weddings, Receptions, Showers &amp; more.
+                Birthdays, Weddings, Anniversaries &amp; Baby Showers.
               </p>
             </div>
           </div>

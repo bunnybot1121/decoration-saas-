@@ -97,7 +97,7 @@ export function EventGalleryModal({
           </p>
 
           {/* Thumbnail strip */}
-          <div className="mt-4 grid grid-cols-3 gap-2.5">
+          <div className="mt-4 grid grid-cols-3 gap-2.5 sm:grid-cols-5">
             {photos.map((photo, idx) => {
               const selected = idx === photoIndex;
               return (

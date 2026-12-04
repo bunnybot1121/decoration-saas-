@@ -57,8 +57,8 @@ export function CelebrationsSection({
           </div>
         </div>
 
-        {/* 5 Event Category Cards */}
-        <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+        {/* 4 Event Category Cards */}
+        <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {EVENT_CATEGORIES.map((category) => (
             <button
               key={category.id}
